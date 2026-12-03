@@ -2,6 +2,8 @@
 
 A lightweight, standalone browser-based viewer for publicly listable object-storage buckets.
 
+### [🚀 Launch Bucket Viewer](https://mr-tomr.github.io/bucket-viewer/)
+
 ## What It Does
 
 Bucket Viewer converts public object-storage listings into a more usable folder-style interface.
@@ -43,7 +45,7 @@ The exact extension and controls may vary by browser. The important requirement 
 
 ## Usage
 
-1. Open Bucket Viewer.
+1. Open [Bucket Viewer](https://mr-tomr.github.io/bucket-viewer/).
 2. Enable your CORS-relaxing browser extension.
 3. Paste the authorized public bucket or container URL.
 4. Click **Detect & Load**.
